@@ -4,7 +4,7 @@ entry.txt in the output directory (MAKEFUN_OUTPUT_DIR, else /output)
 and prints it."""
 import os
 
-TEXT = "Libre-inspired perfume, one 30g bottle at 20% strength\nOn a 0.1g scale, base first into a glass beaker: 0.8g musk, 0.6g vanilla absolute, 0.5g cedarwood oil, 0.3g ambergris accord; heart: 1.2g lavender oil, 0.8g orange blossom absolute, 0.6g jasmine absolute; top: 0.6g mandarin oil, 0.4g petitgrain oil, 0.2g blackcurrant bud absolute. Scent = 6.0g.\nWarm sticky absolutes in warm water, stir, add 24.0g perfumer's alcohol (190-proof ethanol), stir till clear, funnel into an amber spray bottle and label it.\nMacerate 2 weeks in the dark, shaking daily, then rest 1 week.\nSafety: patch-test one spray inside the elbow and wait 24-48h; skip it if it itches or burns. Never wear undiluted oils; keep from flames, eyes and children."
+TEXT = "Libre-inspired perfume, one 30g bottle at 20% strength\nOn a 0.1g scale, base first into a glass beaker: 0.8g musk, 0.6g vanilla absolute, 0.5g cedarwood oil, 0.3g ambergris accord; heart: 1.2g lavender oil, 0.8g orange blossom absolute, 0.6g jasmine absolute; top: 0.6g mandarin oil, 0.4g petitgrain oil, 0.2g blackcurrant bud absolute. Scent = 6.0g. Lavender leads, citrus sparkles, musk-vanilla warms.\nWarm sticky absolutes in warm water, stir, add 24.0g perfumer's alcohol (190-proof ethanol), stir till clear, funnel into an amber spray bottle and label it.\nMacerate 2 weeks in the dark, shaking daily, then rest 1 week.\nSafety: patch-test one spray inside the elbow and wait 24-48h; skip it if it itches or burns. Never wear undiluted oils; keep from flames, eyes and children."
 LIMIT = 800
 
 
